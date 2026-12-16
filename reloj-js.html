@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../Css/estilo.css">
+    <title>Reloj Tabla</title>
+</head>
+<body onLoad="startclock()">
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="animacion.html">Fuego</a>
+        <a href="prueba.html">Nieve</a>
+        <a href="reloj-js.html">Reloj Tabla</a>
+        <a href="reloj.html">Reloj Neón</a>
+    </nav>
+    <h2>Reloj con JavaScript</h2>
+    <form name="clock" onSubmit="return false;">
+        <table>
+            <tr>
+                <td colspan="2">Hoy es:
+                    <input type="text" name="thedate" size="12" value="">
+                </td>
+                <td colspan="2">La hora es:
+                    <input type="text" name="face" size="12" value="">
+                </td>
+            </tr>
+        </table>
+    </form>
+    <script src="../Js/reloj.js"></script>
+    <script src="../Js/prueba2.js"></script>
+   <br>
+   <a href="javascript:history.back()"><h3>Regresar al proyecto</h3></a>
+
+</body>
+</html>

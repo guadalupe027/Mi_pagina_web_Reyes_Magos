@@ -1,0 +1,65 @@
+.shine-text {
+    position: absolute;
+    top: 15%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 8px 24px;
+    color: #000000;
+    font-size: 24px;
+    font-weight: bold;
+    white-space: nowrap;
+    background: linear-gradient(to right, #000000 0, #000000 10%, #000000 20px);
+    background-position: 0;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: shine 3s infinite linear;
+    animation-fill-mode: forwards;
+}
+
+@keyframes shine {
+    0% { background-position: 0; }
+    60% { background-position: 300px; }
+    100% { background-position: 600px; }
+}
+
+body {
+    background: radial-gradient(circle at center, #ffcaca 0%, #ff7a7a 55%, #ff3f3f 100%);
+    overflow: hidden;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+h3 {
+    color: #1261d7;
+    text-shadow: 0 0 8px rgba(18, 97, 215, 0.65);
+}
+
+h1 {
+    cursor: auto;
+    position: absolute;
+    top: 5px;
+    left: 0;
+    right: 0;
+    width: 100%;
+    margin: auto;
+    display: block;
+    text-align: center;
+    white-space: nowrap;
+}
+
+h1 span {
+    position: relative;
+    top: 15px;
+    display: inline-block;
+    animation: bounce 0.3s ease infinite alternate;
+    font-size: 36px;
+    color: #000000;
+    text-shadow: 0 3px 0 #777777, 0 6px 12px rgba(0, 0, 0, 0.55);
+}
+
+@keyframes bounce {
+    100% {
+        top: -5px;
+        text-shadow: 0 3px 0 #777777, 0 12px 15px rgba(0, 0, 0, 0.45);
+    }
+}

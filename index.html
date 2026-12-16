@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../Css/letras.css">
+    <link rel="stylesheet" href="../Css/juego.css">
+    <title>AHORCADO</title>
+    <script src="../Js/juego.js"></script>
+</head>
+<body>
+    <h1>
+        <span>J</span>
+        <span>U</span>
+        <span>E</span>
+        <span>G</span>
+        <span>O</span>
+        <span>&nbsp;</span>
+        <span>D</span>
+        <span>E</span>
+        <span>L</span>
+        <span>&nbsp;</span>
+        <span>A</span>
+        <span>H</span>
+        <span>O</span>
+        <span>R</span>
+        <span>C</span>
+        <span>A</span>
+        <span>D</span>
+        <span>O</span>
+    </h1>
+
+    <div class="shine-text">JUEGO DEL AHORCADO</div>
+
+    <form name="visor">
+        <table>
+            <tr>
+                <td colspan="3">
+                    <textarea class="display" name="displayHombre" rows="6" cols="15"></textarea>
+                </td>
+                <td colspan="3">
+                    <textarea class="display" name="displayLetras" rows="6" cols="15"></textarea>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="6" width="100%">
+                    <input class="display" name="displayPalabra" size="42">
+                </td>
+            </tr>
+            <tr>
+                <td class="letra"><input class="abecedario" type="button" name="botA" value=" A " onClick="Juega(this.form, 'a')"></td>
+                <td class="letra"><input class="abecedario" type="button" name="botB" value=" B " onClick="Juega(this.form, 'b')"></td>
+                <td class="letra"><input class="abecedario" type="button" name="botC" value=" C " onClick="Juega(this.form, 'c')"></td>
+                <td class="letra"><input class="abecedario" type="button" name="botD" value=" D " onClick="Juega(this.form, 'd')"></td>
+                <td class="letra"><input class="abecedario" type="button" name="botE" value=" E " onClick="Juega(this.form, 'e')"></td>
+                <td class="letra"><input class="abecedario" type="button" name="botF" value=" F " onClick="Juega(this.form, 'f')"></td>
+            </tr>
+            <tr>
+                <td class="letra"><input class="abecedario" type="button" name="botG" value=" G " onClick="Juega(this.form, 'g')"></td>
+                <td class="letra"><input class="abecedario" type="button" name="botH" value=" H " onClick="Juega(this.form, 'h')"></td>
+                <td class="letra"><input class="abecedario" type="button" name="botI" value=" I " onClick="Juega(this.form, 'i')"></td>
+                <td class="letra"><input class="abecedario" type="button" name="botJ" value=" J " onClick="Juega(this.form, 'j')"></td>
+                <td class="letra"><input class="abecedario" type="button" name="botK" value=" K " onClick="Juega(this.form, 'k')"></td>
+                <td class="letra"><input class="abecedario" type="button" name="botL" value=" L " onClick="Juega(this.form, 'l')"></td>
+                <td>Ganadas: <input class="juego" type="text" name="ganadas" size="1" value="0"></td>
+            </tr>
+            <tr>
+                <td class="letra"><input class="abecedario" type="button" name="botM" value=" M " onClick="Juega(this.form, 'm')"></td>
+                <td class="letra"><input class="abecedario" type="button" name="botN" value=" N " onClick="Juega(this.form, 'n')"></td>
+                <td class="letra"><input class="abecedario" type="button" name="botÑ" value=" Ñ " onClick="Juega(this.form, 'ñ')"></td>
+                <td class="letra"><input class="abecedario" type="button" name="botO" value=" O " onClick="Juega(this.form, 'o')"></td>
+                <td class="letra"><input class="abecedario" type="button" name="botP" value=" P " onClick="Juega(this.form, 'p')"></td>
+                <td class="letra"><input class="abecedario" type="button" name="botQ" value=" Q " onClick="Juega(this.form, 'q')"></td>
+                <td>Perdidas: <input class="juego" type="text" name="perdidas" size="1" value="0"></td>
+            </tr>
+            <tr>
+                <td class="letra"><input class="abecedario" type="button" name="botR" value=" R " onClick="Juega(this.form, 'r')"></td>
+                <td class="letra"><input class="abecedario" type="button" name="botS" value=" S " onClick="Juega(this.form, 's')"></td>
+                <td class="letra"><input class="abecedario" type="button" name="botT" value=" T " onClick="Juega(this.form, 't')"></td>
+                <td class="letra"><input class="abecedario" type="button" name="botU" value=" U " onClick="Juega(this.form, 'u')"></td>
+                <td class="letra"><input class="abecedario" type="button" name="botV" value=" V " onClick="Juega(this.form, 'v')"></td>
+                <td class="letra"><input class="abecedario" type="button" name="botW" value=" W " onClick="Juega(this.form, 'w')"></td>
+            </tr>
+            <tr>
+                <td class="letra"><input class="abecedario" type="button" name="botX" value=" X " onClick="Juega(this.form, 'x')"></td>
+                <td class="letra"><input class="abecedario" type="button" name="botY" value=" Y " onClick="Juega(this.form, 'y')"></td>
+                <td class="letra"><input class="abecedario" type="button" name="botZ" value=" Z " onClick="Juega(this.form, 'z')"></td>
+                <td colspan="3"><input class="juegonuevo" type="button" name="Inicia" value=" Juego Nuevo " onClick="IniciaJuego(this.form)"></td>
+                <td><input class="limpiar" type="button" value="Limpiar" name="B1" onClick="this.form.ganadas.value='0'; this.form.perdidas.value='0'"></td>
+            </tr>
+        </table>
+    </form>
+
+    <a href="javascript:history.back()" style="position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); z-index: 999;"><h3>Regresar al proyecto</h3></a>
+
+    <script src="../Js/letras.js"></script>
+</body>
+</html>

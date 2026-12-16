@@ -1,0 +1,53 @@
+body {
+    display: grid;
+    place-items: center;
+    height: 100vh;
+    margin: 0;
+    background: #000000;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+nav {
+    position: fixed;
+    top: 15px;
+    display: flex;
+    gap: 15px;
+    z-index: 100;
+}
+
+nav a {
+    color: #00f3ff;
+    text-decoration: none;
+    padding: 8px 16px;
+    border: 2px solid #00f3ff;
+    border-radius: 20px;
+    background: rgba(0, 0, 0, 0.8);
+    box-shadow: 0 0 12px #00f3ff;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background: #00f3ff;
+    color: #000;
+}
+
+div.cuadricula {
+    display: grid;
+    grid-template-columns: repeat(9, 1fr);
+    grid-template-rows: repeat(9, 1fr);
+    width: 55vmin;
+    height: 55vmin;
+    margin-top: 70px;
+}
+
+
+span {
+    --rotate: -10deg;
+    display: block;
+    width: 1vmin;
+    height: 6vmin;
+    background-color: #39ff14;
+    box-shadow: 0 0 10px #39ff14;
+    will-change: transform;
+    transform: rotate(var(--rotate));
+}
