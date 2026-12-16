@@ -3,156 +3,96 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../Css/estilos-reyes.css">
-    <title>Los Reyes Magos</title>
-    <style>
-        mark {
-            background-color: #a8e6cf;
-            color: #1a0b2e;
-            padding: 2px 6px;
-            border-radius: 5px;
-        }
-    </style>
+    <link rel="stylesheet" href="../css/letras.css">
+    <link rel="stylesheet" href="../css/juego.css">
+    <title>AHORCADO</title>
+    <script src="../js/juego.js"></script>
 </head>
 <body>
+    <h1>
+        <span>J</span>
+        <span>U</span>
+        <span>E</span>
+        <span>G</span>
+        <span>O</span>
+        <span>&nbsp;</span>
+        <span>D</span>
+        <span>E</span>
+        <span>L</span>
+        <span>&nbsp;</span>
+        <span>A</span>
+        <span>H</span>
+        <span>O</span>
+        <span>R</span>
+        <span>C</span>
+        <span>A</span>
+        <span>D</span>
+        <span>O</span>
+    </h1>
 
-    <header id="inicio">
-        <div class="titulo-animado">
-            <h1>DÍA DE REYES MAGOS 6 DE ENERO<span>&#160;</span></h1>
-        </div>
-        <p class="subtitulo">Ilusión, regalos, Estrella de Belén y la tradicional Rosca de Reyes</p>
-    </header>
+    <div class="shine-text">JUEGO DEL AHORCADO</div>
 
-    <nav>
-        <ul>
-            <li><a href="#inicio">Inicio</a></li>
-            <li><a href="#tradicion-reyes">Historia y Regalos</a></li>
-            <li><a href="#galeria-reyes">Galería</a></li>
-            <li><a href="#mis-practicas">Mis 10 Prácticas</a></li>
-        </ul>
-    </nav>
+    <form name="visor">
+        <table>
+            <tr>
+                <td colspan="3">
+                    <textarea class="display" name="displayHombre" rows="6" cols="15"></textarea>
+                </td>
+                <td colspan="3">
+                    <textarea class="display" name="displayLetras" rows="6" cols="15"></textarea>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="6" width="100%">
+                    <input class="display" name="displayPalabra" size="42">
+                </td>
+            </tr>
+            <tr>
+                <td class="letra"><input class="abecedario" type="button" name="botA" value=" A " onClick="Juega(this.form, 'a')"></td>
+                <td class="letra"><input class="abecedario" type="button" name="botB" value=" B " onClick="Juega(this.form, 'b')"></td>
+                <td class="letra"><input class="abecedario" type="button" name="botC" value=" C " onClick="Juega(this.form, 'c')"></td>
+                <td class="letra"><input class="abecedario" type="button" name="botD" value=" D " onClick="Juega(this.form, 'd')"></td>
+                <td class="letra"><input class="abecedario" type="button" name="botE" value=" E " onClick="Juega(this.form, 'e')"></td>
+                <td class="letra"><input class="abecedario" type="button" name="botF" value=" F " onClick="Juega(this.form, 'f')"></td>
+            </tr>
+            <tr>
+                <td class="letra"><input class="abecedario" type="button" name="botG" value=" G " onClick="Juega(this.form, 'g')"></td>
+                <td class="letra"><input class="abecedario" type="button" name="botH" value=" H " onClick="Juega(this.form, 'h')"></td>
+                <td class="letra"><input class="abecedario" type="button" name="botI" value=" I " onClick="Juega(this.form, 'i')"></td>
+                <td class="letra"><input class="abecedario" type="button" name="botJ" value=" J " onClick="Juega(this.form, 'j')"></td>
+                <td class="letra"><input class="abecedario" type="button" name="botK" value=" K " onClick="Juega(this.form, 'k')"></td>
+                <td class="letra"><input class="abecedario" type="button" name="botL" value=" L " onClick="Juega(this.form, 'l')"></td>
+                <td>Ganadas: <input class="juego" type="text" name="ganadas" size="1" value="0"></td>
+            </tr>
+            <tr>
+                <td class="letra"><input class="abecedario" type="button" name="botM" value=" M " onClick="Juega(this.form, 'm')"></td>
+                <td class="letra"><input class="abecedario" type="button" name="botN" value=" N " onClick="Juega(this.form, 'n')"></td>
+                <td class="letra"><input class="abecedario" type="button" name="botÑ" value=" Ñ " onClick="Juega(this.form, 'ñ')"></td>
+                <td class="letra"><input class="abecedario" type="button" name="botO" value=" O " onClick="Juega(this.form, 'o')"></td>
+                <td class="letra"><input class="abecedario" type="button" name="botP" value=" P " onClick="Juega(this.form, 'p')"></td>
+                <td class="letra"><input class="abecedario" type="button" name="botQ" value=" Q " onClick="Juega(this.form, 'q')"></td>
+                <td>Perdidas: <input class="juego" type="text" name="perdidas" size="1" value="0"></td>
+            </tr>
+            <tr>
+                <td class="letra"><input class="abecedario" type="button" name="botR" value=" R " onClick="Juega(this.form, 'r')"></td>
+                <td class="letra"><input class="abecedario" type="button" name="botS" value=" S " onClick="Juega(this.form, 's')"></td>
+                <td class="letra"><input class="abecedario" type="button" name="botT" value=" T " onClick="Juega(this.form, 't')"></td>
+                <td class="letra"><input class="abecedario" type="button" name="botU" value=" U " onClick="Juega(this.form, 'u')"></td>
+                <td class="letra"><input class="abecedario" type="button" name="botV" value=" V " onClick="Juega(this.form, 'v')"></td>
+                <td class="letra"><input class="abecedario" type="button" name="botW" value=" W " onClick="Juega(this.form, 'w')"></td>
+            </tr>
+            <tr>
+                <td class="letra"><input class="abecedario" type="button" name="botX" value=" X " onClick="Juega(this.form, 'x')"></td>
+                <td class="letra"><input class="abecedario" type="button" name="botY" value=" Y " onClick="Juega(this.form, 'y')"></td>
+                <td class="letra"><input class="abecedario" type="button" name="botZ" value=" Z " onClick="Juega(this.form, 'z')"></td>
+                <td colspan="3"><input class="juegonuevo" type="button" name="Inicia" value=" Juego Nuevo " onClick="IniciaJuego(this.form)"></td>
+                <td><input class="limpiar" type="button" value="Limpiar" name="B1" onClick="this.form.ganadas.value='0'; this.form.perdidas.value='0'"></td>
+            </tr>
+        </table>
+    </form>
 
-    <main id="contenedor">
+    <a href="javascript:history.back()" style="position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); z-index: 999;"><h3>Regresar al proyecto</h3></a>
 
-        <section class="tarjeta">
-            <h2>Hora Mágica de la Noche de Reyes</h2>
-            <div id="reloj-reyes">00:00:00</div>
-        </section>
-
-        <section id="tradicion-reyes" class="tarjeta">
-            <h2>La Llegada de los Reyes el <mark>6 de Enero</mark></h2>
-            <p>
-                Cada madrugada del <b>6 de enero</b>, los niños despiertan llenos de emoción para descubrir los 
-                <strong>regalos y juguetes</strong> que dejaron <i>Melchor, Gaspar y Baltasar</i> junto al zapato 
-                y el árbol de Navidad, después de haber enviado su <u>carta en globo</u> o <ins>dejarla en el arbolito</ins> la noche anterior. La tradición se celebra con alegría, compartiendo chocolate caliente y la deliciosa <mark>Rosca de Reyes</mark>, los cuales esconden sorpresas y figuras del Niño Jesús, recordando la historia de la Epifanía y la visita de los Reyes Magos al pesebre.
-               los reyes magos sabiendo las travesuras que hacen cada año, dejan regalos y dulces para los niños que se portan bien, mientras que los que se portan mal reciben carbón o ceniza como recordatorio de la importancia de la bondad y el buen comportamiento. igual que la tradición de la rosca de reyes, que simboliza la unión familiar y la celebración de la llegada de los Reyes Magos. los muñecos que se encuentran dentro de la rosca representan al niño Jesús y se cree que quien lo encuentre en su porción de rosca debe organizar una fiesta el 2 de febrero, día de la Candelaria, para compartir tamales y atole con familiares y amigos.Es una tradición que fomenta la convivencia y el espíritu de comunidad, recordando la importancia de compartir y celebrar juntos en familia.
-            </p>
-            <blockquote>
-                "Los reyes son guiados por una estrella brillante en el cielo de Oriente, trajeron oro, incienso y mirra para ir a camino al pesebre, donde nació el niño Jesús. La estrella de Belén simboliza la luz que guía a los Reyes Magos hacia el Salvador, y su historia nos recuerda la importancia de la fe, la esperanza y la generosidad en nuestras vidas."
-            </blockquote>
-            <p>
-                Celebrando la tradición en enero 2<sup>027</sup> con chocolate<br>caliente y la deliciosa <mark>Rosca de Reyes.
-                <abbr title="Melchor, Gaspar y Baltasar">M.G.B.</abbr>
-            </p>
-            <hr>
-
-            <h3>Los Tres Reyes Magos y sus Ofrendas</h3>
-            <table>
-                <thead>
-                    <tr>
-                        <th>Rey Mago</th>
-                        <th>Transporte</th>
-                        <th>Ofrenda Tradicional</th>
-                        <th>Significado</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>Melchor</td>
-                        <td>Camello</td>
-                        <td>Oro</td>
-                        <td>Realeza y prosperidad</td>
-                    </tr>
-                    <tr>
-                        <td>Gaspar</td>
-                        <td>Caballo</td>
-                        <td>Incienso</td>
-                        <td>Espiritualidad y buenos deseos</td>
-                    </tr>
-                    <tr>
-                        <td>Baltasar</td>
-                        <td>Elefante</td>
-                        <td>Mirra</td>
-                        <td>Salud, fuerza y humanidad</td>
-                    </tr>
-                </tbody>
-            </table>
-        </section>
-
-        <section id="galeria-reyes" class="tarjeta">
-            <h2>Galería de Reyes Magos, Regalos y Rosca</h2>
-            <div class="galeria-zoom">
-                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJ9CVsU-8CDj_gsszXZTuG4OmmimDP6YHhc-AsQ9zvZQ&s=10" alt="Reyes Magos y regalos">
-                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmgIdclyiwtEbXxuaAjOZL7llniyybdXnk73P-lstATw&s=10" alt="Estrellas y Luces">
-                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdfRbML05cs6nMcvnNSxvfvGT-WoEJv_fi9CrckI0fng&s=10" alt="Los reyes magos y el niño jesus">
-                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZnNqz-QMEGVplwfeO1Jle8gTbEUHcv8ibi2twQlLCNg&s=10" alt="Rosca de Reyes con chocolate">
-                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKLzFnLkyLGZfEyRLoCucW2jFNnCoMu0DbtaxEoXkm8g&s=10" alt="Chocolate para acompañar la rosca de reyes">
-                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-wAJQU61q7qAMxx3MNXgCWYm_Jtc7MCBsXi47qJM_Pg&s=10" alt="Tamales">
-            </div>
-        </section>
-
-        <section id="mis-practicas" class="tarjeta">
-            <h2>Portafolio de Prácticas (1 a la 10)</h2>
-            <p>Haz clic en cada botón para abrir cada práctica realizada en clase:</p>
-            
-            <div class="grid-practicas">
-    <a href="../practica1/index.html" class="btn-practica">Práctica 1: Etiquetas HTML</a>
-    <a href="../practica2/index.html" class="btn-practica">Práctica 2: Posada Navideña</a>
-    <a href="../practica3/index.html" class="btn-practica">Práctica 3: Formulario Login</a>
-    <a href="../practica4/index.html" class="btn-practica">Práctica 4: Botón Hover</a>
-    <a href="../practica5/index.html" class="btn-practica">Práctica 5: Galería Zoom</a>
-    <a href="../practica6/index.html" class="btn-practica">Práctica 6: Textos Animados</a>
-    <a href="../practica7/index.html" class="btn-practica">Práctica 7: Cielo Estrellado</a>
-    <a href="../practica8/index.html" class="btn-practica">Práctica 8: Reloj Digital</a>
-    <a href="../practica9/Html/index.html" class="btn-practica">Práctica 9: Diversas Páginas</a>
-    <a href="../practica10/Html/index.html" class="btn-practica">Práctica 10: Juego Ahorcado</a>
-</div>
-        </section>
-
-    </main>
-
-    <footer>
-        <address>
-            Proyecto Final — Seminario de Programación Web<br>
-            Celebración del Día de Reyes Magos (6 de Enero)
-        </address>
-    </footer>
-
-    <a href="#inicio" style="position:fixed; bottom:15px; right:15px; background:#c25100; color:#000000; border:2px solid #37deff; padding:10px 18px; border-radius:20px; text-decoration:none; font-weight:bold; z-index:999;">⬆ Subir al Inicio</a>
-
-    <script>
-        function actualizarReloj() {
-            let ahora = new Date();
-            let h = String(ahora.getHours()).padStart(2, '0');
-            let m = String(ahora.getMinutes()).padStart(2, '0');
-            let s = String(ahora.getSeconds()).padStart(2, '0');
-            document.getElementById("reloj-reyes").textContent = h + ":" + m + ":" + s;
-        }
-        actualizarReloj();
-        setInterval(actualizarReloj, 1000);
-
-        for (let i = 0; i < 70; i++) {
-            let estrella = document.createElement('div');
-            estrella.classList.add('estrella');
-            estrella.style.left = Math.random() * 100 + 'vw';
-            estrella.style.top = Math.random() * 100 + 'vh';
-            let tam = Math.random() * 5 + 3;
-            estrella.style.width = tam + 'px';
-            estrella.style.height = tam + 'px';
-            estrella.style.animationDuration = (Math.random() * 3 + 2) + 's';
-            estrella.style.animationDelay = (Math.random() * 3) + 's';
-            document.body.appendChild(estrella);
-        }
-    </script>
+    <script src="../js/juego.js"></script>
 </body>
 </html>

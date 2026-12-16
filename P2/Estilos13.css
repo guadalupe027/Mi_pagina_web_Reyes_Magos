@@ -1,0 +1,120 @@
+body {
+  height: 500%;
+  background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6HLfsiNC2tk2rgdl_Ggfn6vkkgsW2pRXks-Y8gUjGMg&s=10);
+}
+
+p {
+  color: #d4a5ff;
+  text-shadow: 0 0 6px #b088f9, 0 0 12px #9d4edd, 1px 1px 3px black;
+}
+
+
+div.inicial {
+  color: #ffb703;
+  text-align: center;
+  background-color: rgba(139, 30, 10, 0.75);
+  padding: 15px;
+  border-radius: 15px;
+}
+
+h1.inicial {
+  color: #ffdca8;
+  text-align: center;
+  background-color: rgba(204, 51, 0, 0.85);
+  text-shadow: 0 0 10px #ff8c42, 0 0 20px #ff4500;
+  border-radius: 12px;
+  padding: 10px;
+}
+
+p.inicial {
+  color: #7fdfff;
+  font-size: larger;
+  font-style: oblique;
+  font-family: "Times New Roman", Times, serif;
+  font-weight: bold;
+  text-shadow: 0 0 6px #765720, 0 0 12px #0080ff;
+}
+
+p.inicial2 {
+  color: #3fbf5f;
+  font-family: sans-serif;
+  font-size: xx-large;
+  font-weight: lighter;
+  text-shadow: 0 0 6px #058a6e, 0 0 12px #145c2a;
+}
+
+h2,
+h3 {
+  background-color: rgba(58, 176, 255, 0.75);
+  color: #002b5c;
+  text-align: center;
+  border-radius: 10px;
+  padding: 8px;
+}
+
+h4,
+h5 {
+  background-color: #8b5a2b;
+  color: #ffe9c4;
+  text-align: right;
+  border-radius: 10px;
+  padding: 8px;
+}
+
+h6 {
+  background-color: #2e8b57;
+  color: #eafff2;
+  text-align: right;
+  border-radius: 10px;
+  padding: 8px;
+}
+
+a,
+img {
+  display: block;
+}
+
+a {
+  margin: 20px 5px;
+  text-decoration: line-through;
+  color: #ff6b35;
+}
+
+a:hover {
+  color: #7fff9e;
+}
+
+img {
+  width: 100%;
+  max-width: 350px;
+  margin: auto;
+  border-radius: 15px;
+  border: 3px solid #ff6b35;
+}
+
+#primero {
+  font-size: xx-large;
+  font-weight: bold;
+  color: #ffb703;
+}
+
+#parrafo {
+  color: #aa7fb7;
+  background-color: #3ab0ff;
+  text-align: center;
+  font-size: 20px;
+  font-weight: 600;
+  font-style: italic;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+iframe {
+  display: block;
+  width: 100%;
+  max-width: 700px;
+  height: 400px;
+  margin: 25px auto;
+  border-radius: 15px;
+  border: 3px solid #3ab0ff;
+}

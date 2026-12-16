@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/estilo.css">
+    <title>Reloj Neón</title>
+</head>
+<body>
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="animacion.html">Fuego</a>
+        <a href="prueba.html">Nieve</a>
+        <a href="reloj-js.html">Reloj Tabla</a>
+        <a href="reloj.html">Reloj Neón</a>
+    </nav>
+    <div id="reloj"></div>
+    <script>
+        function actualizarReloj() {
+            let d = new Date();
+            let horas = String(d.getHours()).padStart(2, '0');
+            let minutos = String(d.getMinutes()).padStart(2, '0');
+            let segundos = String(d.getSeconds()).padStart(2, '0');
+            document.getElementById("reloj").innerHTML = 
+                "<h1>La hora actual es: <br><span>" + horas + ":" + minutos + ":" + segundos + "</span></h1>";
+        }
+        actualizarReloj();
+        setInterval(actualizarReloj, 1000);
+    </script>
+    <script src="../js/prueba2.js"></script>
+    <a href="javascript:history.back()"><h3>Regresar al proyecto</h3></a>
+</body>
+</html>
